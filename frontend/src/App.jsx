@@ -58,18 +58,18 @@ function App() {
     setCopied(false);
 
     try {
-      const response = await fetch(
-        "http://localhost:8080/analyze",
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify({
-            text: sentence.trim(),
-          }),
-        }
-      );
+  const response = await fetch(
+    `${import.meta.env.VITE_API_URL}/analyze`,
+    {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        text: sentence.trim(),
+      }),
+    }
+  );
 
       if (!response.ok) {
         throw new Error("Unable to analyze sentence.");

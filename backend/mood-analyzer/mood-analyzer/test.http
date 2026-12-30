@@ -1,0 +1,23 @@
+### Positive Test
+POST http://localhost:8080/analyze
+Content-Type: application/json
+
+{
+    "text": "I am extremely happy today"
+}
+
+### Negative Test
+POST http://localhost:8080/analyze
+Content-Type: application/json
+
+{
+    "text": "I feel very sad and disappointed"
+}
+
+### Neutral Test
+POST http://localhost:8080/analyze
+Content-Type: application/json
+
+{
+    "text": "I have a class tomorrow"
+}
